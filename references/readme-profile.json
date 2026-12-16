@@ -1,0 +1,124 @@
+{
+  "skill_description": "XXD Panel 439｜Dialogue Horizon: keeps the photograph above and turns the lower half into a single-line doodle picture book on a pure white ground. Subjects and objects become simple talking symbols along one hand-drawn wavy horizon, in even naive monoline, with spot black fills and reversed-out white words, as a tiny question and answer. Colour is high-key black and white only, white dominant and black as accents, relaxed and cheerful. The horizon sits low as a slim band, the ends facing each other, with a larger empty margin and no decoration in the blank areas. A small quoted line names a concrete object or action, not a musing, in the same pen, any language, Chinese in simplified characters. Outputs PNG top-bottom or left-right comparisons, design-only images, or phone/tablet/desktop/watch wallpapers, from one photo or a folder. Use when the user invokes xxd-panel-439 or asks for a monoline doodle dialogue, wavy horizon, speech bubbles or reversed-out lettering from a photo.",
+  "short_description": "问答地平：把照片里的人和物收成会说话的简笔，沿波浪地平线一问一答",
+  "zh-CN": {
+    "name": "问答地平",
+    "tagline": "把照片里的人和物收成会说话的简笔，沿波浪地平线一问一答。",
+    "look": "上半留着原照片，真实的光色和现场都在，不在这里加字。下半是纯白底上的单线涂鸦绘本：主体和物件收成会说话的简笔符号，排在手绘的波浪地平线上，线是等粗的稚拙单线，局部实黑平涂，气泡里有反白字，只有黑白，白为主、黑为点缀，看着轻松、雀跃。地平线落在下半偏低处，收成细窄横带，左右对望，并不对称，天头明显更大，空白多于图文，页边清楚匀齐，图文不碰边，空白处不加装饰。每个角色旁各有小气泡，一问一答串成小故事，地平线正下方居中还有带引号的小字，取照片里的具体物件或动作，不写感悟，字和线像同一支笔，语种不限，用到中文时写成简体。",
+    "traits": [
+      "等粗稚拙单线",
+      "纯白底上的黑白",
+      "波浪地平线上的简笔",
+      "一问一答小气泡",
+      "地平线下的引号小字",
+      "局部实黑与反白字"
+    ],
+    "good": [
+      "能分成对看双方的照片：窗帘和单人椅、猫和狗、并排的两杯咖啡、两支甜筒",
+      "物件、小房子、花和交通工具也能开口：一排小屋、热气球、郁金香和杯子",
+      "动作清楚、可以摘成一句短引语的画面：举手吹泡、阳光晒到椅子上"
+    ],
+    "poor": [
+      "想在下半保留照片颜色、灰阶或把空白铺满花纹的需求，这里只有黑白，空白不装饰",
+      "密密麻麻的人群、满是招牌小字的街景，收不成几个对看的简笔",
+      "要写感想、哲理或和画面无关的长句，引语只写具体物件或动作",
+      "只有一团看不出物件的雾、夜或远景，没有可以一问一答的东西"
+    ]
+  },
+  "en": {
+    "name": "Dialogue Horizon",
+    "tagline": "Turns people and things in a photo into talking line symbols that ask and answer on a wavy horizon.",
+    "look": "The upper half keeps the photograph, with its real light, colour and setting, and no words added there. The lower half is a single-line doodle picture book on a pure white ground: subjects and objects become simple symbols that can talk, set along a hand-drawn wavy horizon, in naive monoline of even weight, with solid-black fills in places and reversed-out white lettering, black and white only, white leading and black as accents, relaxed and cheerful. The horizon sits low as a slim band, the ends facing each other without matching, the empty margin above clearly larger, blank space outweighing the drawing and the words, even margins on every side, nothing touching the edges, and nothing decorative in the empty areas. Each character has a small speech bubble so a question and an answer make a tiny story, and a small quoted line centred under the horizon names a concrete object or action from the photo, not a musing, lettered with the same pen, in any language, with Chinese in simplified characters when Chinese is used.",
+    "traits": [
+      "Even naive monoline",
+      "Black and white on pure white",
+      "Talking symbols on a wavy horizon",
+      "Question-and-answer bubbles",
+      "Quoted line under the horizon",
+      "Solid black and reversed-out words"
+    ],
+    "good": [
+      "Photos that split into two speakers: a curtain and an armchair, a cat and a dog, two coffees side by side, two cones",
+      "Objects, small buildings, flowers and vehicles that can talk: a row of cottages, hot-air balloons, tulips and a cup",
+      "A clear action that can become a short quotation: arms raised among bubbles, sunlight falling on a chair"
+    ],
+    "poor": [
+      "Requests to keep the photo's colours or greys below, or to fill the blank with pattern, since the drawing is black and white and the empty ground stays bare",
+      "A dense crowd or a street full of signs and tiny lettering, which will not reduce to a few facing symbols",
+      "Requests for a reflection, a moral or a long line unrelated to the picture, since the quotation names an object or an action",
+      "Fog, night or a distant view with nothing to tell apart, so there is no pair to ask and answer"
+    ]
+  },
+  "ja": {
+    "name": "地平線の問答",
+    "tagline": "写真の人や物を話せる簡筆にし、波打つ地平線の上で問いと答えにします。",
+    "look": "上半分は元の写真のまま、光と色とその場の様子が残り、ここに字は足しません。下半分は純白の地の単線らくがき絵本で、人や物は話せる簡略な記号になり、手描きの波打つ地平線の上に並び、線の太さは揃った素朴な単線、ところどころ黒の平塗り、吹き出しには白抜きの字で、色は白と黒だけ、白が主で黒は添え、気持ちはゆるやかで弾みます。地平線は下半分の低い位置で細い横帯になり、左右が向かい合って揃わず、上の余白が明らかに大きく、空白が絵と字より多く、周囲の余白は揃い、絵も字も端に触れず、空白に飾りはありません。それぞれのそばに小さな吹き出しがあり、問いと答えで短い話になり、地平線の真下中央には引用符の小さな字があって、写真の具体的な物や動作を書き、感想は書かず、字と線は同じペンで、言語は限らず、中国語は簡体字です。",
+    "traits": [
+      "太さの揃った素朴な単線",
+      "純白の地の白黒",
+      "波打つ地平線の簡筆",
+      "問いと答えの吹き出し",
+      "地平線の下の引用の小字",
+      "黒の平塗りと白抜きの字"
+    ],
+    "good": [
+      "向かい合って話せる組み合わせ：カーテンと椅子、猫と犬、並んだコーヒー、アイス",
+      "物や小さな建物、花、乗り物も話せる：並んだ小屋、熱気球、チューリップとカップ",
+      "動作がはっきりして短い引用にできる画面：手を挙げてシャボン玉、椅子に差す日ざし"
+    ],
+    "poor": [
+      "下半分に写真の色やグレーや模様を残したい場合（ここは白黒だけで、空白は飾らない）",
+      "人混みや、看板と小さい字だらけの街（向かい合う簡筆にまとまらない）",
+      "感想や哲理、画面と関係ない長文を書きたい場合（引用は具体的な物か動作だけ）",
+      "物の見分けがつかない霧や夜や遠い景色（問答の相手がいない）"
+    ]
+  },
+  "ko": {
+    "name": "문답 지평선",
+    "tagline": "사진 속 사람과 사물을 말하는 간결한 선으로 모아, 물결 지평선 위에서 묻고 답하게 합니다.",
+    "look": "위쪽은 원래 사진 그대로라 빛과 색과 현장은 남고, 여기에 글자를 더하지 않습니다. 아래쪽은 순백 바탕의 단선 낙서 그림책으로, 사람과 사물은 말하는 간결한 기호가 되어 손으로 그린 물결 지평선 위에 놓이고, 선은 굵기가 고른 소박한 단선이며, 일부는 검게 평칠하고, 말풍선에는 흰색으로 뺀 글자가 있으며, 색은 흑백뿐이고 흰색이 주도이며 검정은 포인트이고, 느낌은 느긋하고 들뜹니다. 지평선은 아래쪽의 낮은 자리에서 가느다란 가로띠가 되고, 좌우가 서로를 보며 대칭이지 않고, 위 여백이 분명히 더 크며, 빈칸이 그림과 글자보다 많고, 가장자리 여백은 고르며, 그림과 글자는 끝에 닿지 않고, 빈칸에는 장식이 없습니다. 각자의 곁에 작은 말풍선이 있어 질문과 대답이 짧은 이야기가 되고, 지평선 바로 아래 가운데에는 따옴표 작은 글이 사진 속 구체적인 물건이나 동작을 적으며, 감상은 쓰지 않고, 글자와 선은 같은 펜이며, 언어는 가리지 않고, 중국어는 간체로 씁니다.",
+    "traits": [
+      "굵기 고른 소박한 단선",
+      "순백 바탕의 흑백",
+      "물결 지평선 위의 간결한 선",
+      "묻고 답하는 작은 말풍선",
+      "지평선 아래 따옴표 작은 글",
+      "검은 평칠과 흰 글자"
+    ],
+    "good": [
+      "마주 보고 말할 수 있는 조합: 커튼과 안락의자, 고양이와 개, 나란한 커피, 아이스크림",
+      "사물, 작은 건물, 꽃, 탈것도 말할 수 있음: 늘어선 작은 집, 열기구, 튤립과 컵",
+      "동작이 분명해 짧은 인용으로 뽑히는 장면: 손을 들고 비눗방울, 의자에 드는 햇살"
+    ],
+    "poor": [
+      "아래쪽에 사진 색, 회색조, 무늬를 채우고 싶은 경우(여기는 흑백만 쓰고 빈칸은 꾸미지 않습니다)",
+      "북적이는 인파, 간판과 작은 글자가 가득한 거리(마주 보는 간결한 선으로 모이지 않습니다)",
+      "감상, 철학, 장면과 무관한 긴 문장을 원하는 경우(인용은 구체적인 물건이나 동작만 적습니다)",
+      "물건이 안 보이는 안개, 밤, 먼 풍경(묻고 답할 상대가 없습니다)"
+    ]
+  },
+  "ar": {
+    "name": "أفق الحوار",
+    "tagline": "يحوّل أشخاص الصورة وأشياءها إلى رموز خطية تتبادل سؤالًا وجوابًا على أفق مموّج.",
+    "look": "يبقى النصف العلوي الصورة الأصلية، بضوئها ولونها ومكانها، ومن دون كلمات تُضاف إليه. يصير النصف السفلي كتاب صور بخط واحد على أرضية بيضاء خالصة، فتتحول الشخوص والأشياء إلى رموز بسيطة قادرة على الكلام، مصفوفة على أفق مموّج مرسوم باليد، بخط ساذج متساوي السماكة، مع بقع سوداء مصمتة وحروف بيضاء مفرَّغة، والأبيض والأسود وحدهما، الأبيض غالب والأسود لمسة، بإحساس مرتاح ومبتهج. يستقر الأفق في موضع منخفض كشريط أفقي نحيل، ويتقابل طرفاه من غير تماثل، والهامش العلوي أوضح اتساعًا، والفراغ أوسع من الرسم والكلام، وهوامش الأطراف متساوية، فلا يلامس الرسم ولا الكلام الحافة، ولا زينة في الفراغ. لكل شخصية فقاعة صغيرة فيصير السؤال والجواب حكاية قصيرة، وتحت الأفق في الوسط كلام صغير بين علامتي اقتباس يسمي شيئًا أو حركة بعينها من الصورة لا خواطر، والحروف والخطوط من القلم نفسه، بأي لغة، وإن استُعملت الصينية فبالأحرف المبسطة.",
+    "traits": [
+      "خط ساذج متساوي السماكة",
+      "أبيض وأسود على أرض بيضاء",
+      "رموز على أفق مموّج",
+      "فقاعات سؤال وجواب",
+      "سطر مقتبس تحت الأفق",
+      "أسود مصمت وحروف مفرغة"
+    ],
+    "good": [
+      "صور يمكن أن يتحاور طرفاها: ستارة وكرسي، قطة وكلب، فنجانان متجاوران، مخروطان من البوظة",
+      "أشياء ومبانٍ صغيرة وزهور ومركبات تستطيع الكلام: صف بيوت، مناطيد، زنبق وكوب",
+      "مشاهد ذات حركة واضحة تُختصر في اقتباس قصير: ذراعان مرفوعتان وفقاعات، شمس تقع على كرسي"
+    ],
+    "poor": [
+      "طلب إبقاء لون الصورة أو الرمادي أو نقش يملأ الفراغ في النصف السفلي، فالرسم أبيض وأسود والفراغ بلا زينة",
+      "زحام أو شارع مليء باللافتات والكتابة الصغيرة، إذ لا يُختزل إلى رموز متقابلة",
+      "طلب خواطر أو حكمة أو جملة طويلة لا علاقة لها بالصورة، فالاقتباس يسمي شيئًا أو حركة فقط",
+      "ضباب أو ليل أو مشهد بعيد لا تُميز فيه الأشياء، فلا طرف للسؤال والجواب"
+    ]
+  }
+}

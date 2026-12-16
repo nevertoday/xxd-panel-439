@@ -1,0 +1,4 @@
+interface:
+  display_name: "XXD Panel 439"
+  short_description: "问答地平：把照片里的人和物收成会说话的简笔，沿波浪地平线一问一答"
+  default_prompt: "Use $xxd-panel-439 to turn my photo into Dialogue Horizon artwork."
