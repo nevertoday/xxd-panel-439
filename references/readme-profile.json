@@ -1,8 +1,25 @@
 {
   "skill_description": "XXD Panel 439｜Dialogue Horizon: keeps the photograph above and turns the lower half into a single-line doodle picture book on a pure white ground. Subjects and objects become simple talking symbols along one hand-drawn wavy horizon, in even naive monoline, with spot black fills and reversed-out white words, as a tiny question and answer. Colour is high-key black and white only, white dominant and black as accents, relaxed and cheerful. The horizon sits low as a slim band, the ends facing each other, with a larger empty margin and no decoration in the blank areas. A small quoted line names a concrete object or action, not a musing, in the same pen, any language, Chinese in simplified characters. Outputs PNG top-bottom or left-right comparisons, design-only images, or phone/tablet/desktop/watch wallpapers, from one photo or a folder. Use when the user invokes xxd-panel-439 or asks for a monoline doodle dialogue, wavy horizon, speech bubbles or reversed-out lettering from a photo.",
-  "short_description": "问答地平：把照片里的人和物收成会说话的简笔，沿波浪地平线一问一答",
+  "short_description": "波浪线对白·等粗单线勾勒·书脚小漫画：把照片里的人和物收成会说话的简笔，沿波浪地平线一问一答",
   "zh-CN": {
-    "name": "问答地平",
+    "name": "波浪线对白·等粗单线勾勒·书脚小漫画",
+    "old_name": "问答地平",
+    "open": "旅行包、石头和雨滴到了白纸底边，都长出了笑脸。沿着一条波浪线，它们就能聊起来。",
+    "points": [
+      {
+        "title": "头顶空着好让泡泡飞",
+        "text": "向日葵田飘泡泡那张，女孩举起双臂，和花排在波浪线上。上方大片白纸空着，泡泡往上飘才有了去处，底下一排也不挤。",
+        "sample": "sample-01.png"
+      },
+      {
+        "title": "画得像张涂色卡",
+        "text": "草地上的猫狗那张，毛绒边缘换成等粗黑线。狗用弧线勾出长毛，猫背和尾巴涂了实黑条纹，轮廓里大片空着。这样像张涂色卡，拿彩笔就能填。",
+        "sample": "sample-03.png"
+      }
+    ],
+    "trick": "给角色一人一个小气泡，一问一答，小故事就有了。两个气泡一个留白，一个涂黑写白字，谁问谁答一眼分得开。话越短越像聊天，「下雨啦！开心吗？」这么长正好。",
+    "trick_prompt": "纯白底黑白单线涂鸦，靠下画波浪地平线，天头留大片白；角色排成细窄横带，等粗黑线加局部实黑，配对白气泡与一行引号小字。",
+    "when": "带配角的生活照就能用：草地上的猫狗、长椅边放包的人，雨中的花丛也行，刚好给它们编段对话。",
     "tagline": "把照片里的人和物收成会说话的简笔，沿波浪地平线一问一答。",
     "look": "上半留着原照片，真实的光色和现场都在，不在这里加字。下半是纯白底上的单线涂鸦绘本：主体和物件收成会说话的简笔符号，排在手绘的波浪地平线上，线是等粗的稚拙单线，局部实黑平涂，气泡里有反白字，只有黑白，白为主、黑为点缀，看着轻松、雀跃。地平线落在下半偏低处，收成细窄横带，左右对望，并不对称，天头明显更大，空白多于图文，页边清楚匀齐，图文不碰边，空白处不加装饰。每个角色旁各有小气泡，一问一答串成小故事，地平线正下方居中还有带引号的小字，取照片里的具体物件或动作，不写感悟，字和线像同一支笔，语种不限，用到中文时写成简体。",
     "traits": [
